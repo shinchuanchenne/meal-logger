@@ -1,6 +1,6 @@
 <script setup>
 const appName = 'Meal Logger'
-const description = '記錄每天的餐廳、地點、評分和心情！'
+const description = '記錄每天的餐點、地點、評分和心情！'
 </script>
 
 <template>
